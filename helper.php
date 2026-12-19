@@ -339,7 +339,7 @@ class helper_plugin_discussion extends DokuWiki_Plugin
             return true;
         }
         // Check if user is member of the moderator groups
-        if (!empty($groups) && auth_isMember($groups, $INPUT->server->str('REMOTE_USER'), (array)$USERINFO['grps'])) {
+        if (!empty($groups) && auth_isMember($groups, $INPUT->server->str('REMOTE_USER'), ($USERINFO['grps'] ?? []))) {
             return true;
         }
 
