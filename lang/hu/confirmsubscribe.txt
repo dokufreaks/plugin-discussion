@@ -1,8 +1,11 @@
-Helló!
+Tisztelt Címzett!
 
-Feliratkozásod a @TITLE@ wiki @PAGE@ oldal hozzászólásaira folyamatban van.
+Az Ön fiókjából feliratkozást kezdeményeztek
+a(z) @TITLE@ wiki @PAGE@ c. oldalának hozzászólásaira.
 
-Kérlek kattints a következő linkre a feliratkozás megerősítéséhez: @SUBSCRIBE@
+A megerősítéshez kattintson az alábbi hivatkozásra:
+@SUBSCRIBE@
 
 --
-Ezt a levelet a @DOKUWIKIURL@ DokuWiki generálta automatikusan.
+Ezt az e-mailt a(z) @DOKUWIKIURL@ címen található
+DokuWiki állította elő.

@@ -1,0 +1,20 @@
+Kedves Címzett!
+
+Új megjegyzést fűztek hozzá
+a(z) @TITLE@ wiki @PAGE@ c. oldalához.
+
+Dátum:       @DATE@
+Szerző:      @NAME@
+Hivatkozás:  @COMMENTURL@
+
+A megjegyzés szövege:
+--------------------------------------------------------
+@TEXT@
+--------------------------------------------------------
+
+A további értesítésekről történő leiratkozáshoz
+kattints a következő hivatkozásra: @UNSUBSCRIBE@
+
+--
+Ezt az e-mailt a(z) @DOKUWIKIURL@ címen található
+DokuWiki állította elő.

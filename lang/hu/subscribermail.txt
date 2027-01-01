@@ -1,17 +1,20 @@
-Helló!
+Tisztelt Címzett!
 
-Új komment érkezett a @TITLE@ wiki @PAGE@ oldalához.
+Új megjegyzést fűztek hozzá
+a(z) @TITLE@ wiki @PAGE@ c. oldalához.
 
-Dátum: @DATE@
-Név: @NAME@
-Weboldal: @COMMENTURL@
+Dátum:       @DATE@
+Szerző:      @NAME@
+Hivatkozás:  @COMMENTURL@
 
-Hozzászólás:
+A megjegyzés szövege:
 --------------------------------------------------------
 @TEXT@
 --------------------------------------------------------
 
-A további értesítésekről történő leiratkozáshoz kattintson az következő linkre: @UNSUBSCRIBE@
+A további értesítésekről történő leiratkozáshoz
+kattintson a következő hivatkozásra: @UNSUBSCRIBE@
 
 --
-Ezt a levelet a @DOKUWIKIURL@ DokuWiki generálta automatikusan.
+Ezt az e-mailt a(z) @DOKUWIKIURL@ címen található
+DokuWiki állította elő.
