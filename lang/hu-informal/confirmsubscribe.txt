@@ -1,0 +1,11 @@
+Kedves Címzett!
+
+A fiókodból feliratkozást kezdeményeztek
+a(z) @TITLE@ wiki @PAGE@ c. oldalának hozzászólásaira.
+
+A megerősítéshez kattints az alábbi hivatkozásra:
+@SUBSCRIBE@
+
+--
+Ezt az e-mailt a(z) @DOKUWIKIURL@ címen található
+DokuWiki állította elő.
